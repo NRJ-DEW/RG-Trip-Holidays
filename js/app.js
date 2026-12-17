@@ -258,7 +258,7 @@
 
   function waMessage(v) {
     return [
-      "Hi RG Trip & Holidays! 👋",
+      "Hi RG Trip & Holidays!",
       "I just submitted my enquiry for the *Nepal 7D/6N tour (Lumbini, Pokhara, Muktinath, Manakamana, Kathmandu)*.",
       "",
       "*Name:* " + v.name,
